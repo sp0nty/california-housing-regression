@@ -3,6 +3,3 @@ __pycache__/
 .venv/
 *.pkl
 *.joblib
-data/
-input.csv
-output.csv
